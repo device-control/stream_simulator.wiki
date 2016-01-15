@@ -21,20 +21,20 @@ contents に指定可能な内容は下表の通りである。
       description: "XXX機器をシミュレートするためのシナリオ"
       sequence:
         # 接続
-        - command: open
+        - command: :OPEN
           arguments:
         # 送信
-        - command: send
+        - command: :SEND
           arguments:
             message_data: "03.10.01_CommandData01"
         # 受信
-        - command: receive
+        - command: :RECEIVE
           arguments:
             expected_data: "03.10.01_CommandData01"
             # expected_format: "03.10.01_Response"
             timeout: 5 # 秒
         # 切断
-        - command: close
+        - command: :CLOSE
           arguments:
     ```
 
