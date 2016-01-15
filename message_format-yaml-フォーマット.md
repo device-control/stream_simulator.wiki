@@ -20,11 +20,16 @@ content-type: message_format
 content-version: 0.1
 
 contents:
-  name: "03.05.01_Command"
-  description: "03.05.01 TCP/IP通信条件設定コマンドのフォーマット"
-  # フォーマット定義
+  name: "command_format"
+  description: "コマンド送信用フォーマット"
   format:
-    - name_jp: "ヘッダ部"
-      name: header
-      type: CommandHeaderWithByteCount
+    - name_jp: "コマンド"
+      name: command
+      type: :INT32
+    - name_jp: "パラメータ1"
+      name: parameter1
+      type: :INT32
+    - name_jp: "パラメータ2"
+      name: parameter2
+      type: :INT32
 ```
