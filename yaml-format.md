@@ -38,7 +38,7 @@ content-type 指定可能な文言の意味は以下の通りとなる。
 |4|message_format|メッセージのフォーマットを記述する|
 |5|message_entity|メッセージフォーマットを利用したメッセージエンティティ（実際に送受信するメッセージ）を記述する|
 
-以下に、content-type それぞれの yaml フォーマットを説明する
+以下に、content-type 別のフォーマットを説明する
 
 ## stream_setting
 
