@@ -10,35 +10,33 @@ contents に指定可能な内容は下表の通りである。
 |5| |arguments|それぞれのコマンドに応じた入力値を記述する|
 ※sequence には、 command を複数指定可能で、上から順番にStreamSimulatorがコマンドを解釈し実行する
 
-* 本、yamlサンプル
+* scenario_data yamlのサンプル以下の通り
 
     ```yml
     # coding: utf-8
     content-type: scenario_data
     content-version: 0.1
+    contents:
+      name: "XXX機器シミュレートシナリオ"
+      description: "XXX機器をシミュレートするためのシナリオ"
+      sequence:
+        # 接続
+        - command: open
+          arguments:
+        # 送信
+        - command: send
+          arguments:
+            message_data: "03.10.01_CommandData01"
+        # 受信
+        - command: receive
+          arguments:
+            expected_data: "03.10.01_CommandData01"
+            # expected_format: "03.10.01_Response"
+            timeout: 5 # 秒
+        # 切断
+        - command: close
+          arguments:
     ```
-
-contents:
-  name: "XXX機器シミュレートシナリオ"
-  description: "XXX機器をシミュレートするためのシナリオ"
-  sequence:
-    # 接続
-    - command: open
-      arguments:
-    # 送信
-    - command: send
-      arguments:
-        message_data: "03.10.01_CommandData01"
-    # 受信
-    - command: receive
-      arguments:
-        expected_data: "03.10.01_CommandData01"
-        # expected_format: "03.10.01_Response"
-        timeout: 5 # 秒
-    # 切断
-    - command: close
-      arguments:
-```
 
 以下に、各 command の内容を示す。
 
