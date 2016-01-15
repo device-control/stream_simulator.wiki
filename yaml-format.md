@@ -1,19 +1,16 @@
-StreamSimulatorは、yamlファイルでシミュレートする内容を全て表現している。
+StreamSimulatorは、シミュレートに必要な情報を全てをyamlファイルで表現している。
 StreamSimulatorを動作させるのに必要なyamlファイルは大別すると
 * シミュレートするTCP情報
 * シミュレートするシナリオ情報（動きを表現）
 * 送受信するメッセージフォーマット情報
 * 送受信するメッセージ情報
 
-のyamlファイル群を生成する必要がある。
-ここでは、Streamsimulator が理解するyamlフォーマットのみを記述することとし、yaml フォーマット自体については説明しない。
+のyamlファイル群が必要となる。
+ここでは、Streamsimulator が必要なyamlフォーマットのみを説明することとし、yaml フォーマット自体については説明しない。
 
+## 共通フォーマット
 
-StreamSimulatorが利用する各yamlファイルのフォーマットは、大きく以下の節にわかられている
-* content-type
-* content-version
-* contents
-
+StreamSimulator が利用する各yamlファイルのフォーマットは、共通フォーマットとして以下のサンプルのように content-type、content-version、contents に節に分かれている。
 ```yml
 # サンプル
 content-type: stream_setting
@@ -22,10 +19,14 @@ contents:
 	name: xxx
 	description: yyy
 ```
-各節の内容は
-content-type は、stream_setting / scenario_data / message_struct / message_format / message_entity が指定可能。
-content-version は、現在未使用。暫定として 0.1 を指定している。
-contents は、content-type に指定したものにより内容が異なる。
+
+各節の内容は以下の通りとなる。
+
+|No|節|内容|
+|:---:|:---|:---|
+|1|content-type|stream_setting / scenario_data / message_struct / message_format / message_entity が指定可能|
+|2|content-version|現在未使用。暫定として 0.1 を指定している|
+|3|contents|content-type に指定したものにより内容が異なる|
 
 content-type には下表が指定可能である。
 
