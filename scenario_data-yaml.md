@@ -8,8 +8,29 @@ contents に指定可能な内容は下表の通りである。
 |3|sequence| |シナリオ開始節|
 |4| |command|実行するコマンドを記述する<br>・TCP接続 = :OPEN<br>・TCP切断 = :CLOSE<br>・送信 = :SEND<br>・受信 = :RECEIVE|
 |5| |arguments|それぞれのコマンドに応じた入力値を記述する|
+※sequence には、 command を複数指定可能で、上から順番にStreamSimulatorがコマンドを解釈し実行する
 
+以下に、command の内容に示す。
 
+## :OPEN
+:OPEN コマンドは、TCP/UDP 接続情報をもとにTCP/UDPを開始する。
+arguments はない。
+
+## :SEND
+:SEND コマンドは、指定したメッセージを送信する。
+arguments に指定可能な内容は以下の通り。
+
+    |No|arguments|内容|
+    |:---:|:---|:---|
+    |1|message_entity|送信するメッセージを記述する。具体的には message_entity.contents.name を記述する|
+
+## :RECEIVE
+:SEND コマンドは、指定したメッセージを送信する。
+arguments に指定可能な内容は以下の通り。
+
+    |No|arguments|内容|
+    |:---:|:---|:---|
+    |1|message_entity|送信するメッセージを記述する。具体的には message_entity.contents.name を記述する|
 以下にサンプルyamlを示す
 ```yml
 # coding: utf-8
