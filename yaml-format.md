@@ -30,18 +30,18 @@ contents:
 
 content-type 指定可能な文言の意味は以下の通りとなる。
 
-    |No|content-type|内容|
-    |:---:|:---------------|:--------------- |
-    |1|stream_setting|シミュレートするTCP情報を記述する|
-    |2|scenario_data|シミュレートするシナリオを記述する|
-    |3|message_struct|メッセージフォーマットで利用する構造体を記述する|
-    |4|message_format|メッセージのフォーマットを記述する|
-    |5|message_entity|メッセージフォーマットを利用したメッセージエンティティ（実際に送受信するメッセージ）を記述する|
+|No|content-type|内容|
+|:---:|:---------------|:--------------- |
+|1|stream_setting|シミュレートするTCP情報を記述する|
+|2|scenario_data|シミュレートするシナリオを記述する|
+|3|message_struct|メッセージフォーマットで利用する構造体を記述する|
+|4|message_format|メッセージのフォーマットを記述する|
+|5|message_entity|メッセージフォーマットを利用したメッセージエンティティ（実際に送受信するメッセージ）を記述する|
 
 以下に、content-type 別のフォーマットを説明する
 
-### [[stream_setting yaml]]  
-### [[scenario_data yaml]]  
-### [[message_struct yaml]]  
-### [[message_format yaml]]  
-### [[message_entity yaml]]  
+#### [[stream_setting yaml]]  
+#### [[scenario_data yaml]]  
+#### [[message_struct yaml]]  
+#### [[message_format yaml]]  
+#### [[message_entity yaml]]  
