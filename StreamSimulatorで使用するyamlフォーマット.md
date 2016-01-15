@@ -40,8 +40,8 @@ content-type 指定可能な文言の意味は以下の通りとなる。
 
 以下に、content-type 別のフォーマットを説明する
 
-#### [[stream_setting yaml]]  
-#### [[scenario_data yaml]]  
-#### [[message_struct yaml]]  
-#### [[message_format yaml]]  
-#### [[message_entity yaml]]  
+#### [[stream_setting yaml フォーマット]]  
+#### [[scenario_data yaml フォーマット]]  
+#### [[message_struct yaml フォーマット]]  
+#### [[message_format yaml フォーマット]]  
+#### [[message_entity yaml フォーマット]]  
