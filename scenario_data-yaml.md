@@ -10,7 +10,7 @@ contents に指定可能な内容は下表の通りである。
 |5| |arguments|それぞれのコマンドに応じた入力値を記述する|
 ※sequence には、 command を複数指定可能で、上から順番にStreamSimulatorがコマンドを解釈し実行する
 
-以下に、command の内容に示す。
+以下に、各 command の内容を示す。
 
 ## :OPEN
 :OPEN コマンドは、TCP/UDP 接続情報をもとにTCP/UDP接続を開始する。  
@@ -36,6 +36,7 @@ arguments に指定可能な内容は以下の通り。
 |:---:|:---|:---|
 |1|expected_entity|受信するメッセージエンティティを記述する。この場合、受信したメッセージがフォーマットとエンティティが一致しない場合、StreamSimulatorは終了する。<br>（具体的には message_entityのcontents.name を記述する）|
 |2|expected_format|受信するメッセージフォーマットを記述する。この場合、受信したメッセージと指定したフォーマットが一致しない場合だけ、StreamSimulatorは終了する。<br>（具体的には message_formatのcontents.name を記述する）|
+|3|timeout|受信タイムアウト値（秒）を記述する。指定した時間ないに期待したメッセージが受信されない場合、StreamSimulatorは終了する。<br>※指定がない場合は、無限待ち状態となる
 
 
 
