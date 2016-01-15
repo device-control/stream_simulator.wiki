@@ -11,10 +11,11 @@ contents に指定可能な内容は下表の通りである。
 ※sequence には、 command を複数指定可能で、上から順番にStreamSimulatorがコマンドを解釈し実行する
 
 * 本、yamlサンプル
-```yml
-# coding: utf-8
-content-type: scenario_data
-content-version: 0.1
+    ```yml
+    # coding: utf-8
+    content-type: scenario_data
+    content-version: 0.1
+    ```
 
 contents:
   name: "XXX機器シミュレートシナリオ"
