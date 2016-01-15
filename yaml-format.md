@@ -1,0 +1,73 @@
+StreamSimulatorはyamlで以下の内容を表現している。
+
+各yamlは以下のように、content-type, 　content-version, 　contents で構成している。
+```yml
+# サンプル
+content-type: stream_setting
+content-version: 0.1
+contents:
+	name: xxx
+	description: yyy
+```
+content-type は、stream_setting / scenario_data / message_struct / message_format / message_entity が指定可能。
+content-version は、現在未使用。暫定として 0.1 を指定している。
+contents は、content-type に指定したものにより内容が異なる。
+
+content-type には下表が指定可能である。
+|No|content-type|内容|
+|:---:|:---------------|:--------------- |
+|1|stream_setting|シミュレートするTCP情報を記述する|
+|2|scenario_data|シミュレートするシナリオを記述する|
+|3|message_struct|メッセージフォーマットで利用する構造体を記述する|
+|4|message_format|メッセージのフォーマットを記述する|
+|5|message_entity|メッセージフォーマットを利用したメッセージエンティティ（実際に送受信するメッセージ）を記述する|
+
+以下に、content-type それぞれの yaml フォーマットを説明する
+
+## stream_setting
+
+本yamlは、シミュレートするTCP情報を記述する。
+contents に指定可能な内容は下表の通りである。
+
+|No|contents||内容|
+|:---:|:---|:---|:---|
+|1|name | |シミュレートするTCPの名称を記述する|
+|2|description| |説明文を記述する|
+|3|parameters| |TCP情報記述開始節|
+|4| |type|TCPサーバまたはクライアントを指定する<br>・TCPサーバ = :TCP_SERVER<br>・TCPクライアント = :TCP_CLIENT |
+|5| |name|typeに応じた名称を記述する |
+|6| |ip|使用するＩＰアドレスを指定する |
+|7| |port|使用するポート番号を使用する |
+
+
+以下にサンプルyamlを示す
+```yml
+content-type: stream_setting
+content-version: 0.1
+
+contents:
+  name: "XXX装置TCPサーバ"
+  description: "XXX装置のTCP送受信をシミュレートする"
+  parameters:
+    type: :TCP_SERVER
+    name: "TCPサーバ"
+    ip: "127.0.0.1"
+    port: 7080
+```
+
+
+
+## scenario_data
+
+
+
+
+## message_struct
+
+
+
+## message_format
+
+
+
+## message_entity
