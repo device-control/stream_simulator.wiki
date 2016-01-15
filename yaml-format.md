@@ -1,6 +1,7 @@
 StreamSimulatorはyamlで以下の内容を表現している。
 
 各yamlは以下のように、content-type, 　content-version, 　contents で構成している。
+
 ```yml
 # サンプル
 content-type: stream_setting
@@ -14,6 +15,7 @@ content-version は、現在未使用。暫定として 0.1 を指定してい�
 contents は、content-type に指定したものにより内容が異なる。
 
 content-type には下表が指定可能である。
+
 |No|content-type|内容|
 |:---:|:---------------|:--------------- |
 |1|stream_setting|シミュレートするTCP情報を記述する|
