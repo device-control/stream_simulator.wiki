@@ -22,13 +22,16 @@ contents に指定可能な内容は下表の通りである。
       struct:
         - name_jp: "種別"
           name: kind
-          type: int8
+          type: :INT8
         - name_jp: "コマンド"
           name: command
-          type: int8
+          type: :INT16
+        - name_jp: "サブコマンド"
+          name: command
+          type: :INT32
         - name_jp: "名前"
           name: name[128]
-          type: char
+          type: :CHAR
     ```
 
 以下に、各メンバ要素に指定可能な内容は、[[共通メンバ要素]]を参照すること。
