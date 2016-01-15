@@ -43,5 +43,5 @@ content-type 指定可能な文言の意味は以下の通りとなる。
 [[stream_setting yaml]]
 [[scenario_data yaml]]
 [[message_struct yaml
-[[message_format]]
-[[message_entity]]
+[[message_format yaml]]
+[[message_entity yaml]]
