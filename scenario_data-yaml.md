@@ -10,7 +10,7 @@ contents に指定可能な内容は下表の通りである。
 |5| |arguments|それぞれのコマンドに応じた入力値を記述する|
 ※sequence には、 command を複数指定可能で、上から順番にStreamSimulatorがコマンドを解釈し実行する
 
-* scenario_data yamlのサンプル以下の通り
+* scenario_data yamlのサンプルは以下の通り
 
     ```yml
     # coding: utf-8
