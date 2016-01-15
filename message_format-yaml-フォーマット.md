@@ -32,4 +32,8 @@ contents:
     - name_jp: "パラメータ2"
       name: parameter2
       type: :INT32
+  default_values:
+    command: 0x12345678
+    parameter1: 1
+    parameter2: 2
 ```
