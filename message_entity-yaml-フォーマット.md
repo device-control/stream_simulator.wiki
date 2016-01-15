@@ -14,24 +14,15 @@ message_entity yamlのサンプルは以下の通り
 
 ```yml
 # coding: utf-8
-content-type: message_format
+content-type: message_entity
 content-version: 0.1
-
 contents:
-  name: "command_format"
-  description: "コマンド送信用フォーマット"
-  format:
-    - name_jp: "コマンド"
-      name: command
-      type: :INT32
-    - name_jp: "パラメータ1"
-      name: parameter1
-      type: :INT32
-    - name_jp: "パラメータ2"
-      name: parameter2
-      type: :INT32
-  default_values:
-    command: 0x12345678
-    parameter1: 1
-    parameter2: 2
+  name: "ＡＢＣcommandメッセージ"
+  description: "ＡＢＣコマンドメッセージ"
+  using_format: Command
+  values:
+    command: 0x0001
+    param.arg1: 1
+    param.arg2: 2
+
 ```
