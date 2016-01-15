@@ -1,4 +1,4 @@
-StreamSimulatorは、シミュレートに必要な情報を全てをyamlファイルで表現している。
+StreamSimulatorは、シミュレートに必要な情報全てをyamlファイルで表現している。
 StreamSimulatorを動作させるのに必要なyamlファイルは大別すると
 * シミュレートするTCP情報
 * シミュレートするシナリオ情報（動きを表現）
