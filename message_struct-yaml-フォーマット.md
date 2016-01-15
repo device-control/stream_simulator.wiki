@@ -10,28 +10,28 @@ contents に指定可能な内容は下表の通りである。
 |5| |name|メンバ名|
 |6| |type|データ型|
 
-* struct yamlのサンプルは以下の通り
-
-    ```yml
-    # coding: utf-8
-    content-type: struct
-    content-version: 0.1
-    contents:
-      name: "CommonStruct"
-      description: "メッセージ送受信用の共通の構造体CommonStruct"
-      struct:
-        - name_jp: "種別"
-          name: kind
-          type: :INT8
-        - name_jp: "コマンド"
-          name: command
-          type: :INT16
-        - name_jp: "サブコマンド"
-          name: command
-          type: :INT32
-        - name_jp: "名前"
-          name: name[128]
-          type: :CHAR
-    ```
-
 各メンバ要素のtypeに指定可能なデータ型は、[[共通メンバ要素]]を参照すること。
+
+struct yamlのサンプルは以下の通り
+
+```yml
+# coding: utf-8
+content-type: struct
+content-version: 0.1
+contents:
+  name: "CommonStruct"
+  description: "メッセージ送受信用の共通の構造体CommonStruct"
+  struct:
+    - name_jp: "種別"
+      name: kind
+      type: :INT8
+    - name_jp: "コマンド"
+      name: command
+      type: :INT16
+    - name_jp: "サブコマンド"
+      name: command
+      type: :INT32
+    - name_jp: "名前"
+      name: name[128]
+      type: :CHAR
+```
