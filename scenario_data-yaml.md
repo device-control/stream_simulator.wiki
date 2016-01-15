@@ -22,7 +22,7 @@ arguments に指定可能な内容は以下の通り。
 
 |No|arguments|内容|
 |:---:|:---|:---|
-|1|message_entity|送信するメッセージを記述する。<br>（具体的には message_entity.contents.name を記述する）|
+|1|message_entity|送信するメッセージを記述する。<br>（具体的には message_entityのcontents.name を記述する）|
 
 ## :RECEIVE
 :RECEIVEコマンドは、指定したメッセージが受信されることを期待している。ここで期待値と違うメッセージを受信した場合、本シーケンス処理を中止し、StreamSimulatorは終了する。
@@ -30,8 +30,8 @@ arguments に指定可能な内容は以下の通り。
 
 |No|arguments|内容|
 |:---:|:---|:---|
-|1|expected_entity|受信するメッセージエンティティを記述する。この場合、受信したメッセージがフォーマットとエンティティが一致しない場合、StreamSimulatorは終了する。<br>具体的には message_entity.contents.name を記述する|
-|2|expected_format|受信するメッセージフォーマットを記述する。この場合、受信したメッセージと指定したフォーマットが一致しない場合だけ、StreamSimulatorは終了する。<br>具体的には message_entity.contents.name を記述する|
+|1|expected_entity|受信するメッセージエンティティを記述する。この場合、受信したメッセージがフォーマットとエンティティが一致しない場合、StreamSimulatorは終了する。<br>（具体的には message_entityのcontents.name を記述する）|
+|2|expected_format|受信するメッセージフォーマットを記述する。この場合、受信したメッセージと指定したフォーマットが一致しない場合だけ、StreamSimulatorは終了する。<br>（具体的には message_formatのcontents.name を記述する）|
 
 
 
