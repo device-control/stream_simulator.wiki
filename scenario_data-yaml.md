@@ -13,7 +13,11 @@ contents に指定可能な内容は下表の通りである。
 以下に、command の内容に示す。
 
 ## :OPEN
-:OPEN コマンドは、TCP/UDP 接続情報をもとにTCP/UDPを開始する。
+:OPEN コマンドは、TCP/UDP 接続情報をもとにTCP/UDP接続を開始する。  
+arguments はない。
+
+## :CLOSE
+:CLOSE コマンドは、開始したTCP/UDP接続を切断する。  
 arguments はない。
 
 ## :SEND
