@@ -42,8 +42,8 @@ content-type: scenario_data
 content-version: 0.1
 
 contents:
-  name: "V780エミュレートシナリオ"
-  description: "V780エミュレートシナリオ"
+  name: "XXX機器シミュレートシナリオ"
+  description: "XXX機器をシミュレートするためのシナリオ"
   sequence:
     # 接続
     - command: open
