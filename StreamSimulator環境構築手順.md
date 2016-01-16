@@ -8,7 +8,7 @@ ruby 環境を整えるには、ruby 本体と Devkit のインストールが�
 |:---:| --------------- | --------------- | --------------- |
 | 1 | Ruby2.1.7(32bit) | c:\Ruby\217 | [rubyinstaller-2.1.7.exe](http://dl.bintray.com/oneclick/rubyinstaller/rubyinstaller-2.1.7.exe) |
 | 2 | DevKit | c:\Ruby\devkit\200 | [DevKit-mingw64-32-4.7.2-20130224-1151-sfx.exe](http://dl.bintray.com/oneclick/rubyinstaller/DevKit-mingw64-32-4.7.2-20130224-1151-sfx.exe) |
-| 3 | bundler | ruby インストール先 | ruby gem コマンドでインストール |
+| 3 | bundler | ruby インストール先と同じ | ruby gem コマンドでインストール |
 * Ruby のバージョンは、2016/1/15 現在 "Ruby 2.1.7" が最新 
 * Devkitは、ruby ライブラリ(gem)をインストールするのに必要
 * bundler は ruby gem を便利にインストールするためのコマンド
