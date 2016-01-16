@@ -49,6 +49,7 @@ Ruby 環境構築
 3. Ruby 2.1.7 と DevKit を紐づける
 コマンドプロンプトより以下を実施する
     ```Shell
+    # コマンドプロンプトより以下を実施
     > cd c:\Ruby\devkit\200
     > ruby dk.rb init
     > ruby dk.rb review
