@@ -64,9 +64,9 @@ Ruby 環境構築
 
 コマンドプロンプトより以下を実施する
 
-    ```Shell
-    > gem install bundler
-    ```
+```Shell
+> gem install bundler
+```
 
 StreamSimulator 設置
 -------------------------------
