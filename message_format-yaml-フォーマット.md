@@ -9,9 +9,11 @@ contents に指定可能な内容は下表の通りである。
 |4| |name_jp|メンバ名（日本語）|
 |5| |name|メンバ名|
 |6| |type|メンバのデータ型|
-|7|default_values| |formatで指定したメンバのデフォルト値を設定する<br>指定がない場合のメンバ値は全てゼロで初期化される|
+|3|primary_key| |受信したメッセージがどのフォーマットか判断するためのメンバーキーを設定する|
+|7|default_values| |format節で指定したメンバのデフォルト値を設定する<br>指定がない場合のメンバ値は全てゼロで初期化される|
 
-各メンバ要素のtypeに指定可能なデータ型は、[[共通メンバ要素]]を参照すること。  
+各メンバ要素のtypeに指定可能なデータ型は、[[共通メンバ要素]]を参照すること。
+primary_keyの記述方法は、[[共通メンバに値代入]]を参照すること。  
 default_values の記述方法は、[[共通メンバに値代入]]を参照すること。
 
 message_format yamlのサンプルは以下の通り
@@ -34,6 +36,9 @@ contents:
     - name_jp: "パラメータ2"
       name: parameter2
       type: :INT32
+  # プライマリキーの項目と値を設定
+  primary_key:
+    command: 0x12345678
   default_values:
     command: 0x12345678
     parameter1: 1
