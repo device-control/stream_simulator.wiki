@@ -1,3 +1,5 @@
+StreamSimulator実行手順は以下の通り
+1. 
 
 ```ruby
 # coding: utf-8
