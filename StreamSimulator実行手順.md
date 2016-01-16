@@ -10,7 +10,6 @@ StreamSimulator実行手順は以下の通り
     * (1) … 配置した StreamSimulator の位置（必須）
     * (2) … StreamSimulator データ一式の位置（必須）
     * (3) … 実行したいコマンド（任意）  
-
 を記述する必要がある。
 
 ```ruby
