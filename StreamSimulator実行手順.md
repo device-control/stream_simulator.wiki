@@ -8,7 +8,8 @@ StreamSimulator実行手順は以下の通り
 実行用スクリプトは以下のサンプルに
   * ①配置した StreamSimulator の位置（必須）
   * ②StreamSimulator データ一式の位置（必須）
-  * ③実行したいコマンド（任意）
+  * ③実行したいコマンド（任意）]
+
 を追加する。
 
 ```ruby
