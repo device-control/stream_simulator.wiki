@@ -4,8 +4,9 @@ StreamSimulator実行手順は以下の通り
   * [[StreamSimulator環境構築手順]]に従い、環境を構築してあること
   * [[StreamSimulatorで使用するyamlフォーマット]]に従い、StreamSimulator用データが作成済みであること
 
-1. 実行用rubyスクリプトを作成する。  
-2. 実行用rubyスクリプトを実行する。
+手順：
+  1. 実行用rubyスクリプトを作成する。  
+  2. 実行用rubyスクリプトを実行する。
 
 ### 実行用rubyスクリプトを作成する。
 
