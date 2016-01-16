@@ -5,13 +5,14 @@ StreamSimulator実行手順は以下の通り
 * [[StreamSimulatorで使用するyamlフォーマット]]に従い、StreamSimulator用データが作成済みであること
 
 1. 実行用rubyスクリプトを作成する。  
-実行用スクリプトは以下のサンプルに
+実行用スクリプトのサンプルは以下の通り。
+また、サンプルスクリプトに①～③の情報を記述するだけで実行可能なスクリプトとなる。
   * ①配置した StreamSimulator の位置（必須）
   * ②StreamSimulator データ一式の位置（必須）
   * ③実行したいコマンド（任意）  
-を追加する。
 
 ```ruby
+# 実行サンプルスクリプト
 # coding: utf-8
 $LOAD_PATH.unshift(File.expand_path(File.dirname(__FILE__)))
 
