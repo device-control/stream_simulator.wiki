@@ -63,11 +63,6 @@ Ruby 環境構築
 
 ### bunndler をインストールする手順
 
-```Shell
-# コマンドプロンプトより以下を実施
-> gem install bundler
-```
-
 StreamSimulator 設置
 -------------------------------
 
