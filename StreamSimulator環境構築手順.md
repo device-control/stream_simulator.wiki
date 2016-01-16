@@ -61,7 +61,15 @@ Ruby 環境構築
     > ruby dk.rb install
     ```
 
-### bunndler をインストールする手順
+### bundler をインストールする手順
+ruby gem を管理インストールするには、 bundlerが必要である。
+bundler があれば、各gemバージョンを自動で管理することが可能となる。
+
+```Shell
+# コマンドプロンプトより以下を実施
+> gem install bundler
+```
+
 
 StreamSimulator 設置
 -------------------------------
