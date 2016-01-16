@@ -56,4 +56,7 @@ end
 def show_message_format
   $simulator.show_message_format
 end
+
+# 本スクリプト実行時に開始コマンドを実行する
+start
 ```
