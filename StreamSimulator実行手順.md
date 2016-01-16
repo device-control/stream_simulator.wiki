@@ -5,11 +5,14 @@ StreamSimulator実行手順は以下の通り
 * [[StreamSimulatorで使用するyamlフォーマット]]に従い、StreamSimulator用データが作成済みであること
 
 1. 実行用rubyスクリプトを作成する。  
-実行用スクリプトのサンプルは以下の通り。
-また、サンプルスクリプトに①～③の情報を記述するだけで実行可能なスクリプトとなる。
-  * ①配置した StreamSimulator の位置（必須）
-  * ②StreamSimulator データ一式の位置（必須）
-  * ③実行したいコマンド（任意）  
+実行用スクリプトのサンプルは以下の通り。  
+また、サンプルスクリプトの(1)～(3)に
+
+* (1) … 配置した StreamSimulator の位置（必須）
+* (2) … StreamSimulator データ一式の位置（必須）
+* (3) … 実行したいコマンド（任意）  
+
+を記述する必要がある。
 
 ```ruby
 # 実行サンプルスクリプト
@@ -17,13 +20,13 @@ StreamSimulator実行手順は以下の通り
 $LOAD_PATH.unshift(File.expand_path(File.dirname(__FILE__)))
 
 #---------------------------------------------------
-# ①配置した StreamSimulator 位置を指定
+# (1) 配置した StreamSimulator 位置を指定
 #  本スクリプトの配置位置からの相対パスを指定する必要がある
 #  例：require '../../stream_simulator/stream_simulator'
 require 'stream_simulator'
 
 #---------------------------------------------------
-# ②StreamSimulator データ一式の位置を指定
+# (2) StreamSimulator データ一式の位置を指定
 #  本スクリプトの配置位置からの相対パスを指定する必要がある
 #  例：testdata_path       = 'simulator_data'
 simulator_data = 'simulator_data'
@@ -50,7 +53,7 @@ def stop
 end
 
 #---------------------------------------------------
-# ③使用したいコマンドを追加
+# (3) 使用したいコマンドを追加
 #  stream_simulator のメソッド呼び出しを追加することが可能
 #  以下サンプルコマンドを追加
 
