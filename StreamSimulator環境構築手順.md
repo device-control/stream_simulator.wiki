@@ -63,9 +63,8 @@ Ruby 環境構築
 
 ### bunndler をインストールする手順
 
-コマンドプロンプトより以下を実施する
-
 ```Shell
+# コマンドプロンプトより以下を実施
 > gem install bundler
 ```
 
