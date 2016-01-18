@@ -2,7 +2,7 @@
   * [[StreamSimulator環境構築手順]]に従い、環境を構築してあること
   * [[StreamSimulatorで使用するyamlフォーマット]]に従い、StreamSimulator用データが作成済みであること
 
-StreamSimulator実行するには、実行用rubyスクリプトを作成する。
+StreamSimulator実行するには、実行用rubyスクリプトを作成する必要がある。
 実行用rubyスクリプトは、StreamSimulatorとSimulatorDataとを紐づける役割と実行コマンドを定義することが可能である。 
 以下に実行用rubyスクリプトの作成方法を示す。
 
