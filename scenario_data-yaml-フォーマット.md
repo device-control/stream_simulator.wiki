@@ -12,31 +12,31 @@ contents に指定可能な内容は下表の通りである。
 
 scenario_data yamlのサンプルは以下の通り
 
-    ```yml
-    # coding: utf-8
-    content-type: scenario_data
-    content-version: 0.1
-    contents:
-      name: "XXX機器シミュレートシナリオ"
-      description: "XXX機器をシミュレートするためのシナリオ"
-      sequence:
-        # 接続
-        - command: :OPEN
-          arguments:
-        # 送信
-        - command: :SEND
-          arguments:
-            message_data: "03.10.01_CommandData01"
-        # 受信
-        - command: :RECEIVE
-          arguments:
-            expected_data: "03.10.01_CommandData01"
-            # expected_format: "03.10.01_Response"
-            timeout: 5 # 秒
-        # 切断
-        - command: :CLOSE
-          arguments:
-    ```
+```yml
+# coding: utf-8
+content-type: scenario_data
+content-version: 0.1
+contents:
+  name: "XXX機器シミュレートシナリオ"
+  description: "XXX機器をシミュレートするためのシナリオ"
+  sequence:
+    # 接続
+    - command: :OPEN
+      arguments:
+    # 送信
+    - command: :SEND
+      arguments:
+        message_data: "03.10.01_CommandData01"
+    # 受信
+    - command: :RECEIVE
+      arguments:
+        expected_data: "03.10.01_CommandData01"
+        # expected_format: "03.10.01_Response"
+        timeout: 5 # 秒
+    # 切断
+    - command: :CLOSE
+      arguments:
+```
 
 以下に、各 command の内容を示す。
 
