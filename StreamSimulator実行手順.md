@@ -26,14 +26,14 @@ $LOAD_PATH.unshift(File.expand_path(File.dirname(__FILE__)))
 #  例：require '../../stream_simulator/stream_simulator'
 require 'stream_simulator'
 
+Encoding.default_external = 'utf-8'
+Encoding.default_internal = 'utf-8'
+
 #---------------------------------------------------
 # (2) StreamSimulator データ一式の位置を指定
 #  本スクリプトの配置位置からの相対パスを指定する必要がある
 #  例：testdata_path       = 'simulator_data'
 simulator_data = 'simulator_data'
-
-Encoding.default_external = 'utf-8'
-Encoding.default_internal = 'utf-8'
 
 path = File.expand_path(File.dirname(__FILE__))
 
