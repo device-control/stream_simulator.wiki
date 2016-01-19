@@ -91,7 +91,7 @@ start
 
 ### 実行用rubyスクリプトを実行する
 
-実行用rubyスクリプト execute_stream_simulator.rb を pry で実行する。
+実行用rubyスクリプト execute_stream_simulator.rb を pry で実行する。  
 また、bat ファイルを準備し以下の内容を記述し実行することも可能である。
 
 ```Shell
