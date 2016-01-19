@@ -29,7 +29,7 @@ contents:
       name: command
       type: :INT16
     - name_jp: "サブコマンド"
-      name: command
+      name: sub_command
       type: :INT32
     - name_jp: "名前"
       name: name[128]
