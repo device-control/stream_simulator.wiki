@@ -16,15 +16,16 @@ StreamSimulator実行するには、実行用rubyスクリプトを作成する�
   * (3) … 実行したいコマンド（任意）  
 
 ```ruby
-# 実行サンプルスクリプト(execute.rb)
 # coding: utf-8
+# 実行サンプルスクリプト(execute_stream_simulator.rb)
 $LOAD_PATH.unshift(File.expand_path(File.dirname(__FILE__)))
 
 #---------------------------------------------------
-# (1) 配置した StreamSimulator 位置を指定
+# (1) 配置した StreamSimulator ディレクトリ位置を指定
 #  本スクリプトの配置位置からの相対パスを指定する必要がある
-#  例：require '../../stream_simulator/stream_simulator'
-require 'stream_simulator'
+#  例：stream_simulator_path = '../../stream_simulator/stream_simulator'
+require '../../stream_simulator/stream_simulator'
+
 
 Encoding.default_external = 'utf-8'
 Encoding.default_internal = 'utf-8'
@@ -32,29 +33,39 @@ Encoding.default_internal = 'utf-8'
 #---------------------------------------------------
 # (2) StreamSimulator データ一式の位置を指定
 #  本スクリプトの配置位置からの相対パスを指定する必要がある
-#  例：testdata_path       = 'simulator_data'
-simulator_data = 'simulator_data'
+#  例：simulator_data_path = 'simulator_data'
+simulator_data_path = 'simulator_data'
 
-path = File.expand_path(File.dirname(__FILE__))
+
+#---------------------------------------------------
+# (3) StreamSimulator Stream設定ファイルの位置を指定
+#  本スクリプトの配置位置からの相対パスを指定する必要がある
+#  例：stream_setting_file = 'stream_setting.yml'
+stream_setting_file = 'stream_setting.yml'
+
 
 # パラメータ設定
 $inparam = Hash.new
-$inparam[:simulator_data_path] = path+'/' + simulator_data
+$inparam[:stream_setting_file_path] = File.expand_path(File.dirname(__FILE__))+"/#{stream_setting_file}"
+$inparam[:testdata_path] = File.expand_path(File.dirname(__FILE__))+"/#{simulator_data_path}"
 # シミュレータ生成
 $simulator = StreamSimulator.new $inparam
 
 # 既定のコマンド定義
-# コマンド：StreamSimulator開始
+
+# 開始
 def start
   $simulator.start
 end
-#  コマンド：StreamSimulator終了
+
+# 停止
 def stop
   $simulator.stop
 end
 
+
 #---------------------------------------------------
-# (3) 使用したいコマンドを追加
+# (4) 使用したいコマンドを追加
 #  stream_simulator のメソッド呼び出しを追加することが可能
 #  以下サンプルコマンドを追加
 
@@ -64,7 +75,7 @@ def write(message)
   $simulator.write binary_message
 end
 
-# 
+# 管理しているメッセージデータすべてをバイナリテキストにして表示する
 def show_message
   $simulator.show_message
 end
@@ -80,12 +91,12 @@ start
 
 ### 実行用rubyスクリプトを実行する
 
-通常のrubyスクリプト同様に実行すだけでよい。  
+実行用rubyスクリプト execute_stream_simulator.rb を pry で実行する。
 また、bat ファイルを準備し以下の内容を記述し実行することも可能である。
 
 ```Shell
 # コマンドプロンプトで以下を実施
-> ruby execute.rb
+> pry -r "./execute_stream_simulator.rb"
 ```
 
 実行後、rubyのpry画面が起動するが、特に何もする必要はない。
