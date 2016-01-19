@@ -5,16 +5,16 @@ contents に指定可能な内容は下表の通りである。
 |:---:|:---|:---|:---|
 |1|name | |メッセージフォーマット名称を記述する|
 |2|description| |メッセージフォーマットに対する説明文を記述する|
-|3|format| |メッセージフォーマット構造定義開始節<br>以下のメンバ要素を繰り返し指定可能|
+|3|members| |メッセージフォーマット構造定義開始節<br>以下のメンバ要素を繰り返し指定可能|
 |4| |name_jp|メンバ名（日本語）|
 |5| |name|メンバ名|
 |6| |type|メンバのデータ型|
-|3|primary_key| |受信したメッセージがどのフォーマットか判断するためのメンバーキーを設定する|
-|7|default_values| |format節で指定したメンバのデフォルト値を設定する<br>指定がない場合のメンバ値は全てゼロで初期化される|
+|3|primary_keys| |受信したメッセージがどのフォーマットか判断するためのメンバーキーを設定する|
+|7|default_values| |members節で指定したメンバのデフォルト値を設定する<br>指定がない場合のメンバ値は全てゼロで初期化される|
 
 * 各メンバ要素のtypeに指定可能なデータ型は、[[共通メンバ要素]]を参照すること。
-* primary_keyの記述方法は、[[共通メンバに値代入]]を参照すること。  
-受信したメッセージがどのフォーマットかを判断するにはprimary_keyが利用される。このprimary_keyに指定されたメンバ値と同値でかつメッセージサイズが同値の場合にフォーマット一致と判断する。
+* primary_keysの記述方法は、[[共通メンバに値代入]]を参照すること。  
+受信したメッセージがどのフォーマットかを判断するにはprimary_keysが利用される。このprimary_keysに指定されたメンバ値と同値でかつメッセージサイズが同値の場合にフォーマット一致と判断する。
 * default_values の記述方法は、[[共通メンバに値代入]]を参照すること。
 
 message_format yamlのサンプルは以下の通り
@@ -27,7 +27,7 @@ content-version: 0.1
 contents:
   name: "command_format"
   description: "コマンド送信用フォーマット"
-  format:
+  members:
     - name_jp: "コマンド"
       name: command
       type: :INT32
@@ -38,7 +38,7 @@ contents:
       name: parameter2
       type: :INT32
   # プライマリキーの項目と値を設定
-  primary_key:
+  primary_keys:
     command: 0x12345678
   default_values:
     command: 0x12345678
