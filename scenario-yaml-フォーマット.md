@@ -1,4 +1,4 @@
-本yamlは、シミュレートするシナリオを記述する。  
+本yamlは、シミュレートするシナリオ（動作仕様）を記述する。  
 contents に指定可能な内容は下表の通りである。
 
 |No|contents||内容|
@@ -10,11 +10,11 @@ contents に指定可能な内容は下表の通りである。
 |5| |arguments|それぞれのコマンドに応じた入力値を記述する|
 ※sequence には、 command を複数指定可能で、上から順番にStreamSimulatorがコマンドを解釈し実行する
 
-scenario_data yamlのサンプルは以下の通り
+scenario yamlのサンプルは以下の通り
 
 ```yml
 # coding: utf-8
-content-type: scenario_data
+content-type: scenario
 content-version: 0.1
 contents:
   name: "XXX機器シミュレートシナリオ"
