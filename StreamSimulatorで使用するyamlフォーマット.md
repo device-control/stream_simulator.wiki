@@ -24,7 +24,7 @@ contents:
 
 |No|節|内容|
 |:---:|:---|:---|
-|1|content-type|stream_setting / scenario_data / message_struct / message_format / message_entity が指定可能|
+|1|content-type|stream_setting / scenario / message_struct / message_format / message_entity が指定可能|
 |2|content-version|現在未使用。暫定として 0.1 を指定している|
 |3|contents|content-type に指定したものにより内容が異なる|
 
@@ -33,7 +33,7 @@ content-type 指定可能な文言の意味は以下の通りとなる。
 |No|content-type|内容|
 |:---:|:---------------|:--------------- |
 |1|stream_setting|シミュレートするTCP情報を記述する|
-|2|scenario_data|シミュレートするシナリオを記述する|
+|2|scenario|シミュレートするシナリオを記述する|
 |3|message_struct|メッセージフォーマットで利用する構造体を記述する|
 |4|message_format|メッセージのフォーマットを記述する|
 |5|message_entity|メッセージフォーマットを利用したメッセージエンティティ（実際に送受信するメッセージ）を記述する|
@@ -41,7 +41,7 @@ content-type 指定可能な文言の意味は以下の通りとなる。
 以下に、content-type 別のフォーマットを説明する
 
 #### [[stream_setting yaml フォーマット]]  
-#### [[scenario_data yaml フォーマット]]  
+#### [[scenario yaml フォーマット]]  
 #### [[message_struct yaml フォーマット]]  
 #### [[message_format yaml フォーマット]]  
 #### [[message_entity yaml フォーマット]]  
