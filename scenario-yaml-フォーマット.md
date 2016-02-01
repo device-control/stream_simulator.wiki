@@ -16,7 +16,7 @@ scenario yamlのサンプルは以下の通り
 content-type: scenario
 content-version: 0.1
 contents:
-  name: "XXX機器シミュレートシナリオ"
+  name: XXX_Scenario"
   description: "XXX機器をシミュレートするためのシナリオ"
   sequence:
     - name: XXX_Sequence_000
