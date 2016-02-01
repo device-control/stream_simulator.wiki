@@ -43,6 +43,7 @@ content-type 指定可能な文言の意味は以下の通りとなる。
 
 #### [[stream_setting yaml フォーマット]]  
 #### [[scenario yaml フォーマット]]  
+#### [[sequence yaml フォーマット]]  
 #### [[message_struct yaml フォーマット]]  
 #### [[message_format yaml フォーマット]]  
 #### [[message_entity yaml フォーマット]]  
