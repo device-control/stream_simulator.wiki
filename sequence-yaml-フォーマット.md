@@ -21,20 +21,20 @@ contents:
   description: "XXX機器をシミュレートするためのシーケンス_000"
   commands:
     # 接続
-    - command: :OPEN
+    - name: :OPEN
       arguments:
     # 送信
-    - command: :SEND
+    - name: :SEND
       arguments:
         message_data: "03.10.01_CommandData01"
     # 受信
-    - command: :RECEIVE
+    - name: :RECEIVE
       arguments:
         expected_data: "03.10.01_CommandData01"
         # expected_format: "03.10.01_Response"
         timeout: 5 # 秒
     # 切断
-    - command: :CLOSE
+    - name: :CLOSE
       arguments:
 ```
 
