@@ -6,7 +6,7 @@ contents に指定可能な内容は下表の通りである。
 |1|name | |シミュレートするシナリオの名称を記述する|
 |2|description| |シナリオに対する説明文を記述する|
 |3|commands| |シナリオ開始節|
-|4| |command|実行するコマンドを記述する<br>・TCP接続 = :OPEN<br>・TCP切断 = :CLOSE<br>・送信 = :SEND<br>・受信 = :RECEIVE|
+|4| |name|実行するコマンドを記述する<br>・TCP接続 = :OPEN<br>・TCP切断 = :CLOSE<br>・送信 = :SEND<br>・受信 = :RECEIVE|
 |5| |arguments|それぞれのコマンドに応じた入力値を記述する|
 ※commands には、 command を複数指定可能で、上から順番にStreamSimulatorがコマンドを解釈し実行する
 
