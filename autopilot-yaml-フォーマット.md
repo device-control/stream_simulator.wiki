@@ -48,3 +48,23 @@ contents:
       - send_entity: command01
         interval: 5
 ```
+
+以下に、:AUTO_RESPONSEと:INTERVAL_SEND それぞれのtypeについて説明する。  
+
+## :AUTO_RESPONSE
+:AUTO_RESPONSE は、受信したメッセージに対応する応答メッセージを記述することで自動応答を表現している。    
+arguments に指定可能な内容は以下の通り。  
+
+|No|arguments|内容|
+|:---:|:---|:---|
+|1|request_format|受信するメッセージフォーマット名を記述する。|
+|2|response_entity|受信したメッセージに対する応答メッセージエンティティ名を記述する。|
+
+## :INTERVAL_SEND
+:INTERVAL_SEND は、一定間隔でメッセージを送信する内容を記述する。      
+arguments に指定可能な内容は以下の通り。  
+
+|No|arguments|内容|
+|:---:|:---|:---|
+|1|send_entity|送信するメッセージエンティティ名を記述する。|
+|2|interval|送信する間隔（秒）を記述する。|
