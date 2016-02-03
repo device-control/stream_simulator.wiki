@@ -1,4 +1,4 @@
-本yamlは、scenariで利用するメッセージフォーマットを記述する。  
+本yamlは、scenarioで利用するメッセージフォーマットを記述する。  
 contents に指定可能な内容は下表の通りである。
 
 |No|contents||内容|
