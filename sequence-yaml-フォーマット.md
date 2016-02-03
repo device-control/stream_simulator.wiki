@@ -23,16 +23,37 @@ contents:
     # 接続
     - name: :OPEN
       arguments:
+
     # 送信
     - name: :SEND
       arguments:
         message_data: "03.10.01_CommandData01"
+
     # 受信
     - name: :RECEIVE
       arguments:
         expected_data: "03.10.01_CommandData01"
         # expected_format: "03.10.01_Response"
         timeout: 5 # 秒
+
+    # 待ち
+    - name: :WAIT
+      arguments:
+        time: 10 # 10秒待ち
+    - name: :WAIT
+      arguments:
+        time: :WAIT_FOR_EVER # 無限待ち
+
+    # 変数設定
+    - name: :SET_VARIABLE
+      arguments:
+        exec: ":COUNTER = 5" # :COUNTER変数に5を代入
+    - name: :SET_VARIABLE
+      arguments:
+        exec:
+          - ":COUNTER2 = 0" # :COUNTER2変数にゼロを代入
+          - ":COUNTER2 = :COUNTER + 5" # :COUNTER2 = :COUNTER + 5 を実行する
+
     # 切断
     - name: :CLOSE
       arguments:
