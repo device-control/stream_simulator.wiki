@@ -104,7 +104,7 @@ arguments に指定可能な内容は以下の通り。
 |1|exec|変数に対する振る舞いを記述する。また、yaml配列要素として複数の振る舞いを記述することも可能|
 
 ## :AUTOPILOT_START
-:AUTOPILOT_STARTコマンドは、オートパイロットに記述された内容を開始する。オートパイロットに関してはＸＸＸを参照すること。  
+:AUTOPILOT_STARTコマンドは、オートパイロットに記述された内容を開始する。オートパイロットに関しては[[autopilot yaml フォーマット]]を参照すること。  
 arguments に指定可能な内容は以下の通り。
 
 |No|arguments|内容|
@@ -112,7 +112,7 @@ arguments に指定可能な内容は以下の通り。
 |1|name|開始するオートパイロットの名前を記述する。<br>（具体的には autopilot のcontents.name を記述する）|
 
 ## :AUTOPILOT_END
-:AUTOPILOT_ENDコマンドは、:AUTOPILOT_STARTで指定したオートパイロットを終了する。オートパイロットに関してはＸＸＸを参照すること。  
+:AUTOPILOT_ENDコマンドは、:AUTOPILOT_STARTで指定したオートパイロットを終了する。オートパイロットに関しては[[autopilot yaml フォーマット]]を参照すること。  
 arguments に指定可能な内容は以下の通り。
 
 |No|arguments|内容|
