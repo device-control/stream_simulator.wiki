@@ -14,11 +14,10 @@ contents に指定可能な内容は下表の通りである。
 
 以下にサンプルyamlを示す
 ```yml
-content-type: stream_setting
+ontent-type: stream_setting
 content-version: 0.1
-
 contents:
-  name: "XXX装置TCPサーバ"
+  name: XXX_TCPServer
   description: "XXX装置のTCP送受信をシミュレートする"
   parameters:
     type: :TCP_SERVER
