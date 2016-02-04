@@ -13,7 +13,10 @@ StreamSimulator実行するには、実行用rubyスクリプトを作成する�
 
   * (1) … 配置した StreamSimulator の位置（必須）
   * (2) … StreamSimulator データ一式の位置（必須）
-  * (3) … 実行したいコマンド（任意）  
+  * (3) … StreamSimulator 使用するStream名（必須）
+  * (4) … StreamSimulator ログの出力先（必須）
+  * (5) … 起動時に実行するシナリオ名（任意）
+  * (6) … 使用したいコマンド（任意）
 
 ```ruby
 # coding: utf-8
