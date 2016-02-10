@@ -27,12 +27,12 @@ contents:
     # 送信
     - name: :SEND
       arguments:
-        message_data: "03.10.01_CommandData01"
+        message_entity: "03.10.01_CommandData01"
 
     # 受信
     - name: :RECEIVE
       arguments:
-        expected_data: "03.10.01_CommandData01"
+        expected_entity: "03.10.01_CommandData01"
         # expected_format: "03.10.01_Response"
         timeout: 5 # 秒
 
