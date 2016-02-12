@@ -40,6 +40,7 @@ contents:
         override_values:
           - name: member1_int8
             value: 0x02
+        mismatched_action: :NEXT_COMMAND
         timeout: 5 # 秒
 
     # 待ち
