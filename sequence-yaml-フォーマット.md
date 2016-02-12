@@ -92,12 +92,12 @@ arguments に指定可能な内容は以下の通り。
 
 |No|arguments||内容|
 |:---:|:---|:---|:---|
-|1|expected_entity|受信するメッセージエンティティを記述する。この場合、受信したメッセージがフォーマットとエンティティが一致しない場合、StreamSimulatorは終了する。<br>（具体的には message_entityのcontents.name を記述する）|
-|2|expected_format|受信するメッセージフォーマットを記述する。この場合、受信したメッセージと指定したフォーマットが一致しない場合だけ、StreamSimulatorは終了する。<br>（具体的には message_formatのcontents.name を記述する）|
+|1|expected_entity||受信するメッセージエンティティを記述する。この場合、受信したメッセージがフォーマットとエンティティが一致しない場合、StreamSimulatorは終了する。<br>（具体的には message_entityのcontents.name を記述する）|
+|2|expected_format||受信するメッセージフォーマットを記述する。この場合、受信したメッセージと指定したフォーマットが一致しない場合だけ、StreamSimulatorは終了する。<br>（具体的には message_formatのcontents.name を記述する）|
 |3|override_values||送信するメッセージでオーバーライドしたい項目と値を記述する。<br>yaml配列要素で記述する|
 |4||name|オーバーライドする項目名を記述する。<br>（具体的には message_entity の values に設定するメンバ名を記述する）|
 |5||value|オーバーライドする値を記述する。|
-|6|timeout|受信タイムアウト値（秒）を記述する。指定した時間ないに期待したメッセージが受信されない場合、StreamSimulatorは終了する。<br>※指定がない場合は、無限待ち状態となる
+|6|timeout||受信タイムアウト値（秒）を記述する。指定した時間ないに期待したメッセージが受信されない場合、StreamSimulatorは終了する。<br>※指定がない場合は、無限待ち状態となる
 
 ## :WAIT
 :WAITコマンドは、指定した時間(秒)、処理を停止する。  
