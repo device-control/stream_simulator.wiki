@@ -73,8 +73,8 @@ arguments はない。
 :SEND コマンドは、指定したメッセージを送信する。
 arguments に指定可能な内容は以下の通り。
 
-|No|arguments|内容|
-|:---:|:---|:---|
+|No|arguments||内容|
+|:---:|:---|:---|:---|
 |1|message_entity||送信するメッセージを記述する。<br>（具体的には message_entityのcontents.name を記述する）|
 |2|override_values||送信するメッセージでオーバーライドしたい項目と値を記述する。<br>|yaml配列要素で記述する|
 |3||name|オーバーライドする項目名を記述する。<br>（具体的には message_entity の values に設定するメンバ名を記述する）|
