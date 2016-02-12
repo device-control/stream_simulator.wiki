@@ -28,6 +28,9 @@ contents:
     - name: :SEND
       arguments:
         message_entity: "03.10.01_CommandData01"
+        override_values:
+          - name: member1_int8
+            value: 0x01
 
     # 受信
     - name: :RECEIVE
