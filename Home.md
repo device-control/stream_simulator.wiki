@@ -14,3 +14,5 @@ StreamSimulator は下図のようなアプレケーション構成で、それ�
 [[StreamSimulatorで使用するyamlフォーマット]]
 
 [[StreamSimulator実行手順]]
+
+[[StreamSimulator実行結果ログ]]
