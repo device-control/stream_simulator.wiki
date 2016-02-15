@@ -4,6 +4,7 @@ StreamSimulatorを実行すると、[[StreamSimulator実行手順]]に記載し�
 
 ### OK
 
+本ファイルの先頭に[OK]が記述されていれば、全てシナリオに記載した通りの動作となったことを示す。
 ```text
 [OK]
 [LOGS]
@@ -45,6 +46,7 @@ StreamSimulatorを実行すると、[[StreamSimulator実行手順]]に記載し�
 
 ### ERROR
 
+本ファイルの先頭に[ERROR]が記述されていれば、シナリオ通りの動作となっていないことを示す。また、ERRORが発生した時点でシナリオは中断される。
 ```text
 [ERROR]
  position: [15] 99_error_scenario.99_error_sequence.RECEIVE
@@ -99,6 +101,7 @@ StreamSimulatorを実行すると、[[StreamSimulator実行手順]]に記載し�
 
 ### WARNING
 
+本ファイルはシナリオ通りの動作となったが、一部例外の動作があったことを示す[WARNING]が[OK]の直下に出力される。[WARNING]の右側の数値は、[WARNING]発生件数を示し、それぞれの発生内容を記載される。
 ```text
 [OK]
 [WARNING] 2
