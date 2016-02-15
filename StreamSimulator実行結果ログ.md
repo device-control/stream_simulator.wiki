@@ -25,7 +25,9 @@ StreamSimulatorを実行すると、[[StreamSimulator実行手順]]に記載し�
         command send: name="01_01_01_memory_write_command_entity", message="00000000025CFF6EF00128800000025201089800103C0000000000000000000000000..."
         command send: member_list=
           header.transaction_kind: 0x0000
+          
           ...
+          
 <-    command[RECEIVE]
 ->    command[SET_VARIABLE]
       position: [114] v780uhf_emulator_scenario.03_data_write_sequence.SET_VARIABLE
@@ -74,10 +76,12 @@ StreamSimulatorを実行すると、[[StreamSimulator実行手順]]に記載し�
 <-    command[OPEN]
 ->    command[SEND]
       position: [5] 99_error_scenario.99_error_sequence.SEND
-        command send: name="01_01_01_memory_write_command_entity", message="00000000025CFF6EF00128800000025201089800103C00000000000000000000000000..."
+        command send: name="01_01_01_memory_write_command_entity", message="00000000025CFF6EF00128800000025201089800103C000000000000000000000000..."
         command send: member_list=
           header.transaction_kind: 0x0000
+        
         ...
+        
         not same as expected message. value is different.
           expected_message entity="99_03_host_response_entity"
           difference_member_list=
@@ -95,5 +99,59 @@ StreamSimulatorを実行すると、[[StreamSimulator実行手順]]に記載し�
 ### WARNING
 
 ```text
-
+[OK]
+[WARNING] 2
+ 1:
+ position: [15] 98_warning_scenario.98_warning_sequence.RECEIVE
+ message: not same as expected message. value is different.
+  expected_message entity="98_03_host_response_entity"
+  difference_member_list=
+    stored_pc: expected=0x0000 <=> actual=0x3000
+    epc_code[2]: expected=0x00 <=> actual=0xAD
+    epc_code[5]: expected=0x00 <=> actual=0x13
+    epc_code[6]: expected=0x00 <=> actual=0x06
+    epc_code[7]: expected=0x00 <=> actual=0x24
+    epc_code[8]: expected=0x00 <=> actual=0x13
+    epc_code[9]: expected=0x00 <=> actual=0x06
+    epc_code[10]: expected=0x00 <=> actual=0x46
+    epc_code[11]: expected=0x00 <=> actual=0xC5
+ 2:
+ position: [17] 98_warning_scenario.98_warning_sequence.RECEIVE
+ message: not same as expected message. format is different.
+  expected_message format="03.10.02_Response"
+  actual_message   format="03.08.04_Response"
+[LOGS]
+->scenario[98_warning_scenario]
+  position: [1] 98_warning_scenario
+->  sequence[98_warning_sequence]
+    position: [2] 98_warning_scenario.98_warning_sequence
+->    command[SET_VARIABLE]
+      position: [3] 98_warning_scenario.98_warning_sequence.SET_VARIABLE
+        command set variable: exec=":WRITE_ADDRESS = 0x28800000"
+        command set variable: exec=":READ_ADDRESS = 0x28A00000"
+        command set variable: exec=":RFCOMMANDINFO_SIZE = 594"
+<-    command[SET_VARIABLE]
+->    command[OPEN]
+      position: [4] 98_warning_scenario.98_warning_sequence.OPEN
+        command open: name="TCPクライアント", ip="192.168.10.200", port="502"
+<-    command[OPEN]
+->    command[SEND]
+      position: [5] 98_warning_scenario.98_warning_sequence.SEND
+        command send: name="01_01_01_memory_write_command_entity", message="00000000025CFF6EF00128800000025201089800103C00000000000000000000000000..."
+        command send: member_list=
+          header.transaction_kind: 0x0000
+          
+          ...
+          
+<-    command[RECEIVE]
+->    command[SET_VARIABLE]
+      position: [26] 98_warning_scenario.98_warning_sequence.SET_VARIABLE
+        command set variable: exec=":READ_ADDRESS += :RFCOMMANDINFO_SIZE"
+<-    command[SET_VARIABLE]
+->    command[CLOSE]
+      position: [27] 98_warning_scenario.98_warning_sequence.CLOSE
+        command close: name="TCPクライアント", ip="192.168.10.200", port="502"
+<-    command[CLOSE]
+<-  sequence[98_warning_sequence]
+<-scenario[98_warning_scenario]
 ```
