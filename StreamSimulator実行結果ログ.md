@@ -104,6 +104,7 @@ StreamSimulatorを実行すると、[[StreamSimulator実行手順]]に記載し�
 
 本ファイルはシナリオ通りの動作となったが、一部例外の動作があったことを示す[WARNING]が[OK]の直下に出力される。  
 [WARNING]の右側の数値は、[WARNING]発生件数を示し、それぞれの発生内容がその後に記載される。
+例：:RECEIVEコマンドのオプションmismatched_actionに「:NEXT_COMMAND」を指定して場合、次のコマンドに進んだ条件がワーニングとして出力される。
 ```text
 [OK]
 [WARNING] 2
