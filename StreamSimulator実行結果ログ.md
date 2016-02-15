@@ -39,3 +39,61 @@ StreamSimulatorを実行すると、[[StreamSimulator実行手順]]に記載し�
 <-scenario[v780uhf_emulator_scenario]
 
 ```
+
+### ERROR
+
+```text
+[ERROR]
+ position: [15] 99_error_scenario.99_error_sequence.RECEIVE
+ message: not same as expected message. value is different.
+  expected_message entity="99_03_host_response_entity"
+  difference_member_list=
+    stored_pc: expected=0x0000 <=> actual=0x3000
+    epc_code[2]: expected=0x00 <=> actual=0xAD
+    epc_code[5]: expected=0x00 <=> actual=0x13
+    epc_code[6]: expected=0x00 <=> actual=0x06
+    epc_code[7]: expected=0x00 <=> actual=0x24
+    epc_code[8]: expected=0x00 <=> actual=0x13
+    epc_code[9]: expected=0x00 <=> actual=0x06
+    epc_code[10]: expected=0x00 <=> actual=0x46
+    epc_code[11]: expected=0x00 <=> actual=0xC5
+[LOGS]
+->scenario[99_error_scenario]
+  position: [1] 99_error_scenario
+->  sequence[99_error_sequence]
+    position: [2] 99_error_scenario.99_error_sequence
+->    command[SET_VARIABLE]
+      position: [3] 99_error_scenario.99_error_sequence.SET_VARIABLE
+        command set variable: exec=":WRITE_ADDRESS = 0x28800000"
+        command set variable: exec=":READ_ADDRESS = 0x28A00000"
+        command set variable: exec=":RFCOMMANDINFO_SIZE = 594"
+<-    command[SET_VARIABLE]
+->    command[OPEN]
+      position: [4] 99_error_scenario.99_error_sequence.OPEN
+        command open: name="TCPクライアント", ip="192.168.10.200", port="502"
+<-    command[OPEN]
+->    command[SEND]
+      position: [5] 99_error_scenario.99_error_sequence.SEND
+        command send: name="01_01_01_memory_write_command_entity", message="00000000025CFF6EF00128800000025201089800103C00000000000000000000000000..."
+        command send: member_list=
+          header.transaction_kind: 0x0000
+        ...
+        not same as expected message. value is different.
+          expected_message entity="99_03_host_response_entity"
+          difference_member_list=
+            stored_pc: expected=0x0000 <=> actual=0x3000
+            epc_code[2]: expected=0x00 <=> actual=0xAD
+            epc_code[5]: expected=0x00 <=> actual=0x13
+            epc_code[6]: expected=0x00 <=> actual=0x06
+            epc_code[7]: expected=0x00 <=> actual=0x24
+            epc_code[8]: expected=0x00 <=> actual=0x13
+            epc_code[9]: expected=0x00 <=> actual=0x06
+            epc_code[10]: expected=0x00 <=> actual=0x46
+            epc_code[11]: expected=0x00 <=> actual=0xC5
+```
+
+### WARNING
+
+```text
+
+```
