@@ -1,0 +1,41 @@
+StreamSimulatorを実行すると、[[StreamSimulator実行手順]]に記載した「(4) … StreamSimulator ログの出力先（必須）」にシナリオ名＋.logのファイル名で出力される。出力内容は想定通りの動作となったことを示す「ＯＫ」、想定通りでない「ERROR」または「WARNING」が出力され、それら結果に加え動作ログも出力される。
+以下に、それぞれの出力サンプルを示す。
+
+### OK
+
+```text
+[OK]
+[LOGS]
+->scenario[v780uhf_emulator_scenario]
+  position: [1] v780uhf_emulator_scenario
+->  sequence[01_id_read_sequence]
+    position: [2] v780uhf_emulator_scenario.01_id_read_sequence
+->    command[SET_VARIABLE]
+      position: [3] v780uhf_emulator_scenario.01_id_read_sequence.SET_VARIABLE
+        command set variable: exec=":WRITE_ADDRESS = 0x28800000"
+        command set variable: exec=":READ_ADDRESS = 0x28A00000"
+        command set variable: exec=":RFCOMMANDINFO_SIZE = 594"
+<-    command[SET_VARIABLE]
+->    command[OPEN]
+      position: [4] v780uhf_emulator_scenario.01_id_read_sequence.OPEN
+        command open: name="TCPクライアント", ip="192.168.10.200", port="502"
+<-    command[OPEN]
+->    command[SEND]
+      position: [5] v780uhf_emulator_scenario.01_id_read_sequence.SEND
+        command send: name="01_01_01_memory_write_command_entity", message="00000000025CFF6EF00128800000025201089800103C0000000000000000000000000..."
+        command send: member_list=
+          header.transaction_kind: 0x0000
+          ...
+<-    command[RECEIVE]
+->    command[SET_VARIABLE]
+      position: [114] v780uhf_emulator_scenario.03_data_write_sequence.SET_VARIABLE
+        command set variable: exec=":READ_ADDRESS += :RFCOMMANDINFO_SIZE"
+<-    command[SET_VARIABLE]
+->    command[CLOSE]
+      position: [115] v780uhf_emulator_scenario.03_data_write_sequence.CLOSE
+        command close: name="TCPクライアント", ip="192.168.10.200", port="502"
+<-    command[CLOSE]
+<-  sequence[03_data_write_sequence]
+<-scenario[v780uhf_emulator_scenario]
+
+```
