@@ -5,7 +5,7 @@ StreamSimulatorを実行すると、[[StreamSimulator実行手順]]に記載し�
 ### OK
 
 ```text
-[OK]
+**[OK]**
 [LOGS]
 ->scenario[v780uhf_emulator_scenario]
   position: [1] v780uhf_emulator_scenario
