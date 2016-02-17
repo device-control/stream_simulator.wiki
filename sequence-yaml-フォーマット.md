@@ -27,13 +27,20 @@ contents:
     # 送信
     - name: :SEND
       arguments:
-        message_data: "03.10.01_CommandData01"
+        message_entity: "03.10.01_CommandData01"
+        override_values:
+          - name: member1_int8
+            value: 0x01
 
     # 受信
     - name: :RECEIVE
       arguments:
-        expected_data: "03.10.01_CommandData01"
+        expected_entity: "03.10.01_CommandData01"
         # expected_format: "03.10.01_Response"
+        override_values:
+          - name: member1_int8
+            value: 0x02
+        mismatched_action: :NEXT_COMMAND
         timeout: 5 # 秒
 
     # 待ち
@@ -73,19 +80,26 @@ arguments はない。
 :SEND コマンドは、指定したメッセージを送信する。
 arguments に指定可能な内容は以下の通り。
 
-|No|arguments|内容|
-|:---:|:---|:---|
-|1|message_entity|送信するメッセージを記述する。<br>（具体的には message_entityのcontents.name を記述する）|
+|No|arguments||内容|
+|:---:|:---|:---|:---|
+|1|message_entity||送信するメッセージを記述する。<br>（具体的には message_entityのcontents.name を記述する）|
+|2|override_values||送信するメッセージでオーバーライドしたい項目と値を記述する。<br>yaml配列要素で記述する|
+|3||name|オーバーライドする項目名を記述する。<br>（具体的には message_entity の values に設定するメンバ名を記述する）|
+|4||value|オーバーライドする値を記述する。|
 
 ## :RECEIVE
-:RECEIVEコマンドは、指定したメッセージが受信されることを期待している。ここで期待値と違うメッセージを受信した場合、本シーケンス処理を中止し、StreamSimulatorは終了する。
+:RECEIVEコマンドは、指定したメッセージが受信されることを期待している。ここで期待値と違うメッセージを受信した場合、mismatched_action で指定した動作を行う。
 arguments に指定可能な内容は以下の通り。
 
-|No|arguments|内容|
-|:---:|:---|:---|
-|1|expected_entity|受信するメッセージエンティティを記述する。この場合、受信したメッセージがフォーマットとエンティティが一致しない場合、StreamSimulatorは終了する。<br>（具体的には message_entityのcontents.name を記述する）|
-|2|expected_format|受信するメッセージフォーマットを記述する。この場合、受信したメッセージと指定したフォーマットが一致しない場合だけ、StreamSimulatorは終了する。<br>（具体的には message_formatのcontents.name を記述する）|
-|3|timeout|受信タイムアウト値（秒）を記述する。指定した時間ないに期待したメッセージが受信されない場合、StreamSimulatorは終了する。<br>※指定がない場合は、無限待ち状態となる
+|No|arguments||内容|
+|:---:|:---|:---|:---|
+|1|expected_entity||受信するメッセージエンティティを記述する。この場合、受信したメッセージがフォーマットとエンティティが一致しない場合、StreamSimulatorは終了する。<br>（具体的には message_entityのcontents.name を記述する）|
+|2|expected_format||受信するメッセージフォーマットを記述する。この場合、受信したメッセージと指定したフォーマットが一致しない場合だけ、StreamSimulatorは終了する。<br>（具体的には message_formatのcontents.name を記述する）|
+|3|override_values||送信するメッセージでオーバーライドしたい項目と値を記述する。<br>yaml配列要素で記述する|
+|4||name|オーバーライドする項目名を記述する。<br>（具体的には message_entity の values に設定するメンバ名を記述する）|
+|5||value|オーバーライドする値を記述する。|
+|6|mismatched_action||期待値と違うメッセージを受信した場合の動作を記述する。<br>・マッチするまで待ち続ける = :CONTINUE （デフォルト）<br>・シナリオ終了 = :END_OF_SCENARIO<br>・次のコマンドへ進む = :NEXT_COMMAND|
+|7|timeout||受信タイムアウト値（秒）を記述する。指定した時間ないに期待したメッセージが受信されない場合、StreamSimulatorは終了する。<br>※指定がない場合は、無限待ち状態となる
 
 ## :WAIT
 :WAITコマンドは、指定した時間(秒)、処理を停止する。  
