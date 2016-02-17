@@ -6,12 +6,12 @@ StreamSimulatorを動作させるのに必要なyamlファイルは大別する�
   * scenario yaml
   * sequence yaml
 * 送受信するメッセージフォーマット情報  
-** message_struct yaml
-** message_format yaml
+  * message_struct yaml
+  * message_format yaml
 * 送受信するメッセージ情報  
-** message_entity yaml
+  * message_entity yaml
 * 自動動作の情報  
-** autopilot yaml フォーマット
+  * autopilot yaml フォーマット
 
 ここでは、Streamsimulator が必要なyamlファイル群のフォーマットのみを説明することとし、yaml フォーマット自体については説明しない。
 
