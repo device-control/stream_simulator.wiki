@@ -16,3 +16,5 @@ StreamSimulator は下図のようなアプレケーション構成で、それ�
 [[StreamSimulator実行手順]]
 
 [[StreamSimulator実行結果ログ]]
+
+[[StreamSimulatorクラス構成]]
