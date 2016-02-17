@@ -13,6 +13,8 @@ StreamSimulatorを動作させるのに必要なyamlファイルは大別する�
 * 自動動作の情報  
   * autopilot yaml フォーマット
 
+![アプリケーション構成](https://raw.github.com/wiki/device-control/stream_simulator/images/05_yamlデータ構造図.png) 
+
 ここでは、Streamsimulator が必要なyamlファイル群のフォーマットのみを説明することとし、yaml フォーマット自体については説明しない。
 
 ## 共通フォーマット
