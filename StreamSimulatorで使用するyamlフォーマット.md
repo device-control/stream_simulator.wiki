@@ -1,12 +1,18 @@
 StreamSimulatorは、シミュレートに必要な情報全てをyamlファイルで表現している。
-StreamSimulatorを動作させるのに必要なyamlファイルは大別すると
+StreamSimulatorを動作させるのに必要なyamlファイルは大別すると以下の通りとなる。
 * シミュレートするTCP情報
+** stream_setting yaml
 * シミュレートするシナリオ情報（動きを表現）
+** scenario yaml
+** sequence yaml 
 * 送受信するメッセージフォーマット情報
+** message_struct yaml 
+** message_format yaml 
 * 送受信するメッセージ情報
+** message_entity yaml
 * 自動動作の情報
+** autopilot yaml フォーマット
 
-が必要となる。
 ここでは、Streamsimulator が必要なyamlファイル群のフォーマットのみを説明することとし、yaml フォーマット自体については説明しない。
 
 ## 共通フォーマット
