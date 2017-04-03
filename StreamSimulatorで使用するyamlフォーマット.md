@@ -25,8 +25,8 @@ StreamSimulator が利用する各yamlファイルのフォーマットは、共
 content-type: stream_setting
 content-version: 0.1
 contents:
-	name: xxx
-	description: yyy
+  name: xxx
+  description: yyy
 ```
 
 各節の内容は以下の通りとなる。
