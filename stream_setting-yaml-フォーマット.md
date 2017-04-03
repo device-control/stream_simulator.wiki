@@ -6,7 +6,7 @@ contents に指定可能な内容は下表の通りである。
 |1|name | |シミュレートするTCPの名称を記述する|
 |2|description| |説明文を記述する|
 |3|parameters| |TCP情報記述開始節|
-|4| |type|TCPサーバまたはクライアントを指定する<br>・TCPサーバ = :TCP_SERVER<br>・TCPクライアント = :TCP_CLIENT<br>・WebSocketサーバ = :WEB_SOCKET_SERVER<br>・WebSocketクライアント = :WEB_SOCKET_CLIENT<br>・Serial = :SERIAL |
+|4| |type|接続方法を指定する<br>・TCPサーバ = :TCP_SERVER<br>・TCPクライアント = :TCP_CLIENT<br>・WebSocketサーバ = :WEB_SOCKET_SERVER<br>・WebSocketクライアント = :WEB_SOCKET_CLIENT<br>・Serial = :SERIAL |
 |5| |name|typeに応じた名称を記述する |
 |6| |ip|使用するＩＰアドレスを指定する |
 |7| |port|使用するポート番号を使用する |
