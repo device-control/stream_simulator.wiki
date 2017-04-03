@@ -1,6 +1,6 @@
 StreamSimulatorは、シミュレートに必要な情報全てをyamlファイルで表現している。
 StreamSimulatorを動作させるのに必要なyamlファイルは大別すると以下の通りとなる。
-* シミュレートするTCP情報  
+* シミュレートするTCP/UDP/WebSocket/Serial情報  
   * stream_setting yaml
 * シミュレートするシナリオ情報（動きを表現）  
   * scenario yaml
