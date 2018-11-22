@@ -25,9 +25,9 @@ contents:
       # command00 を受信したら response00 を返す
       - request_format: command00
         response_entity: response00
-      # command00 を受信したら response00 を返す
-      - request_format: command00
-        response_entity: response00
+      # command01 を受信したら response01 を返す
+      - request_format: command01
+        response_entity: response01
 ```
 
 自動送信(INTERVAL_SEND)のサンプル
